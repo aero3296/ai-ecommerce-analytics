@@ -1,0 +1,136 @@
+.ol-page {
+  display: grid;
+  gap: var(--s);
+  grid-template-columns: minmax(0, 1fr);
+}
+.ol-filters,
+.ol-page .panelhead {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.ol-filters small {
+  margin-left: auto;
+}
+.ol-page label {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: #535974;
+  font-size: 13px;
+}
+.ol-page select {
+  padding: 8px 12px;
+  background: white;
+  border-radius: 9px;
+  border: 1px solid var(--line);
+  font-weight: 550;
+}
+.ol-metrics {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+.ol-metrics strong {
+  font-size: clamp(18px, 1.58vw, 26px);
+  letter-spacing: -0.45px;
+  display: block;
+  margin: 10px 0;
+  overflow-wrap: anywhere;
+}
+.ol-metrics small:first-child {
+  color: #444d66;
+  font-size: 13px;
+}
+.ol-metrics svg,
+.ol-stars svg,
+.ol-note a {
+  color: var(--purple);
+}
+.ol-caption {
+  margin: 5px 0 12px;
+}
+.ol-stars > div {
+  margin-top: 22px;
+}
+.ol-stars strong {
+  font-size: 17px;
+}
+.ol-meter {
+  height: 9px;
+  border-radius: 6px;
+  background: #f2f0fa;
+  margin: 8px 0;
+}
+.ol-meter span {
+  height: 100%;
+  background: #7356e8;
+  display: block;
+  border-radius: inherit;
+}
+.ol-stars > div + div .ol-meter span {
+  background: #eb9761;
+}
+.ol-stars p,
+.ol-note {
+  font-size: 12.5px;
+  line-height: 1.8;
+  color: #656d85;
+}
+.ol-stars p {
+  margin-top: 20px;
+}
+.ol-scroll {
+  overflow: auto;
+  max-height: 355px;
+}
+.ol-scroll thead {
+  position: sticky;
+  top: 0;
+  background: #fff;
+  z-index: 1;
+}
+.ol-scroll th,
+.ol-scroll td {
+  padding: 12px;
+  text-align: right;
+}
+.ol-scroll th:first-child {
+  text-align: left;
+}
+.ol-focus {
+  background: #f3efff;
+}
+@media (max-width: 1200px) {
+  .ol-metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 650px) {
+  .ol-filters .switch {
+    display: flex;
+    width: 100%;
+  }
+  .ol-filters .switch button {
+    flex: 1;
+    padding: 7px 2px;
+    justify-content: center;
+    font-size: 12px;
+  }
+  .ol-metrics {
+    gap: 9px;
+  }
+  .ol-metrics .panel {
+    padding: 13px;
+  }
+  .ol-metrics strong {
+    font-size: 17px;
+  }
+  .ol-metrics .panel:last-child strong {
+    font-size: 15px;
+  }
+  .ol-page small {
+    font-size: 11px;
+  }
+}

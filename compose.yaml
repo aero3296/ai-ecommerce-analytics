@@ -1,0 +1,18 @@
+services:
+  analytics:
+    build: .
+    ports:
+      - "127.0.0.1:3001:3000"
+    env_file:
+      - path: .env.local
+        required: false
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3000/api/ask').then(r=>{if(!r.ok)process.exit(1)}).catch(()=>process.exit(1))"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 15s
+    volumes:
+      - reports:/app/.local-data
+volumes:
+  reports:

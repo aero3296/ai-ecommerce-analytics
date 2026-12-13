@@ -1,0 +1,118 @@
+.shell {
+  --muted: #636e83;
+  --line: #e2e6ef;
+}
+.shell .kpi-pick {
+  position: relative;
+  transition:
+    border-color 0.15s,
+    box-shadow 0.15s,
+    background 0.15s;
+}
+.metric-target {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  border-radius: inherit;
+  width: 100%;
+}
+.shell .kpi-pick:hover {
+  border-color: #b0a5ef;
+  box-shadow: 0 4px 10px #392c7410;
+}
+.shell .kpi-pick.selected-metric {
+  border-color: #9786f5;
+  background: linear-gradient(122deg, #f5f2ff, #fff 85%);
+  box-shadow: 0 1px 4px #42377d0d;
+}
+.shell .kpi-pick.selected-metric [data-slot="card-description"] {
+  color: #5130ce;
+  font-weight: 650;
+}
+.kpi .delta b {
+  padding: 2px 5px;
+  border-radius: 5px;
+}
+.kpi .good {
+  color: #077760;
+  background: #e9f8f4;
+}
+.kpi .bad {
+  color: #bc343e;
+  background: #fff1ef;
+}
+.shell .panel,
+.shell .kpi {
+  box-shadow: 0 2px 5px #1e243804;
+}
+.shell nav button.active {
+  position: relative;
+  color: #5532d2;
+}
+.shell nav button.active:before {
+  content: "";
+  width: 3px;
+  height: 50%;
+  border-radius: 6px;
+  background: #7353e7;
+  position: absolute;
+  left: 0;
+}
+.shell .category-chip {
+  background: #eeeaff;
+  border-radius: 8px;
+  color: #5236bc;
+  padding: 5px 10px;
+  font-size: 13px;
+  margin: 3px 0 12px;
+  overflow-wrap: anywhere;
+  text-align: left;
+  max-width: 100%;
+}
+.shell tbody tr:hover {
+  background: #f9f8ff;
+}
+.shell .panelhead h2 {
+  letter-spacing: -0.2px;
+}
+.shell .product small {
+  margin-top: 1px;
+}
+.shell .product .picon {
+  height: 33px;
+  width: 33px;
+}
+.shell .group {
+  letter-spacing: 0.06em;
+  color: #69758a;
+}
+.shell .tag {
+  white-space: nowrap;
+}
+@media (max-width: 660px) {
+  .shell .title {
+    gap: 8px;
+  }
+  .shell .actions .switch button {
+    min-height: 32px;
+  }
+  .shell .stats .kpi .delta {
+    gap: 3px;
+    white-space: normal;
+    flex-wrap: wrap;
+  }
+  .shell .stats .kpi .delta b {
+    padding: 2px 3px;
+  }
+  .shell .stats .kpi {
+    padding: 12px;
+  }
+  .shell .category-chip {
+    min-height: 34px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .shell * {
+    transition: none !important;
+  }
+}

@@ -1,0 +1,15 @@
+**
+!package.json
+!package-lock.json
+!next.config.mjs
+!postcss.config.mjs
+!tsconfig.json
+!next-env.d.ts
+!app/
+!app/**
+!components/
+!components/**
+!lib/
+!lib/**
+**/.env*
+**/.local-data/**

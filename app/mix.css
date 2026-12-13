@@ -1,0 +1,270 @@
+.share-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-height: 312px;
+}
+
+.share-head {
+  align-items: center;
+  gap: 8px;
+}
+
+.share-clear {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border: 1px solid #d8d4f2;
+  border-radius: 999px;
+  background: #f6f4ff;
+  color: #5b41d9;
+  font-family: inherit;
+  font-size: 12px;
+  line-height: 1.4;
+  cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.share-clear:hover,
+.share-clear:focus-visible {
+  background: #ece8ff;
+  outline: 2px solid #7055e9;
+  outline-offset: 1px;
+}
+
+.share-cue {
+  margin: -2px 0 2px;
+  font-size: 12px;
+  line-height: 1.35;
+  color: #64748b;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.share-cue-on {
+  color: #5b41d9;
+  font-weight: 500;
+}
+
+.share-body {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex: 1;
+  min-width: 0;
+}
+
+.share-chart {
+  position: relative;
+  width: 144px;
+  height: 144px;
+  flex: 0 0 144px;
+}
+
+.share-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  transform: rotate(-90deg);
+}
+
+.share-track {
+  fill: none;
+  stroke: #eef0f4;
+  stroke-width: 16;
+}
+
+.share-arc {
+  fill: none;
+  stroke-width: 16;
+  stroke-linecap: butt;
+}
+
+.share-arc-active {
+  stroke-width: 18;
+}
+
+.share-arc-dim {
+  opacity: 0.35;
+}
+
+.share-center {
+  position: absolute;
+  inset: 26px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  pointer-events: none;
+  gap: 2px;
+}
+
+.share-val {
+  font-size: 19px;
+  line-height: 1.15;
+  font-weight: 700;
+  color: #0f172a;
+  font-variant-numeric: tabular-nums;
+}
+
+.share-amt {
+  max-width: 100%;
+  font-size: 11px;
+  line-height: 1.25;
+  color: #64748b;
+  font-variant-numeric: tabular-nums;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.share-legend {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.share-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  min-width: 0;
+  padding: 5px 8px;
+  border: 1px solid transparent;
+  border-radius: 9px;
+  background: transparent;
+  color: #1e293b;
+  font-family: inherit;
+  font-size: 13px;
+  line-height: 1.3;
+  text-align: left;
+}
+
+.share-row i {
+  flex: 0 0 9px;
+}
+
+.share-btn {
+  cursor: pointer;
+}
+
+.share-btn:hover,
+.share-row-active {
+  background: #f8fafc;
+}
+
+.share-btn:focus-visible {
+  outline: 2px solid #7055e9;
+  outline-offset: 1px;
+  background: #f8fafc;
+}
+
+.share-row-sel {
+  background: #f4f1ff;
+  border-color: #cfc6f8;
+  color: #3b2899;
+  font-weight: 600;
+}
+
+.share-other {
+  color: #64748b;
+  cursor: default;
+}
+
+.share-name {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.share-pct {
+  flex: 0 0 auto;
+  font-size: 12px;
+  color: #475569;
+  font-variant-numeric: tabular-nums;
+}
+
+.share-row-sel .share-pct {
+  color: #5b41d9;
+}
+
+.share-empty {
+  margin: 0;
+  font-size: 13px;
+  color: #94a3b8;
+}
+
+@media (max-width: 440px) {
+  .share-body {
+    gap: 12px;
+  }
+
+  .share-chart {
+    width: 124px;
+    height: 124px;
+    flex-basis: 124px;
+  }
+
+  .share-center {
+    inset: 22px;
+  }
+
+  .share-val {
+    font-size: 16px;
+  }
+
+  .share-amt {
+    font-size: 10px;
+  }
+
+  .share-row {
+    padding: 4px 6px;
+    gap: 6px;
+    font-size: 12px;
+  }
+
+  .share-pct {
+    font-size: 11px;
+  }
+}
+
+.share-panel {
+  container-type: inline-size;
+}
+@container (min-width:360px) {
+  .share-chart {
+    width: 46%;
+    height: auto;
+    aspect-ratio: 1;
+    flex: 0 0 46%;
+    max-width: 216px;
+  }
+  .share-center {
+    inset: 19%;
+  }
+  .share-val {
+    font-size: 24px;
+  }
+  .share-body {
+    justify-content: space-evenly;
+  }
+  .share-legend {
+    max-width: 250px;
+  }
+}
+@container (max-width:290px) {
+  .share-body {
+    flex-direction: column;
+  }
+  .share-legend {
+    width: 100%;
+  }
+}
